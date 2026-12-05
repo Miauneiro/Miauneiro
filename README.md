@@ -29,7 +29,8 @@
 I am **Senior Data Engineer and Lead Developer** at **[PHAIR-EARTH](https://phair-earth.com)** (Physics and AI for a
 Resilient Earth), a climate-risk spin-off of the University of Lisbon (Instituto Dom Luiz). The work grew from one
 station pipeline into a **hub-and-spoke platform**: one data hub with several products on top of it. I designed, built and run
-the hub and the Warning, Downscaling and Calls apps; Risk and Layers are built by colleagues on the same data.
+the hub and the Warning, Downscaling and Calls apps, and I co-develop Risk with our COO, who built it; Layers is built
+by a colleague on the same data.
 
 ```mermaid
 flowchart LR
@@ -39,6 +40,7 @@ flowchart LR
     DS --> WA
     DS --> R["PHAIR-Risk<br/>long-term risk to 2100"]
     DS --> L["PHAIR Layers<br/>surface and atmosphere layers"]
+    W --> R
     W --> C["PHAIR-Calls<br/>funding and tenders"]
 ```
 
@@ -87,6 +89,20 @@ Collects public funding and procurement notices (PT/ES), reads the documents and
 company profile with an LLM, then puts the decision in cards: stack, funnel and sources.
 
 `LLM evaluation` `scraping` `PDF parsing` `scoring`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### PHAIR-Risk
+**Climate risk to 2100, from hazard to impact.**
+Our COO's climate-risk platform: hazards (heat stress, wildfire, pluvial and coastal floods, wind), exposure,
+vulnerability, risk and impacts for every municipality in Portugal, by period and SSP scenario, with your own assets
+and area reports. I co-develop it: I brought it into the PHAIR platform (shared sign-in, design system and dark theme,
+live warnings and forecasts from the data hub through its API, desktop client and CI) and I work on its performance.
+
+`React` `Leaflet` `FastAPI` `SSP scenarios` `Tauri`
 
 </td>
 </tr>
