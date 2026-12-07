@@ -1,11 +1,12 @@
 <!-- header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06141B,45:13404F,100:A9CC4A&height=230&section=header&text=Jo%C3%A3o%20Manero&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Data%20engineering%20for%20weather%20and%20climate&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="João Manero - Data engineering for weather and climate"/>
+  <a href="https://claude.ai/artifact/R3CNCrN5p35opvu8Rq9rpf"><img src="assets/header.svg" width="100%" alt="João Manero - Founding Engineer, Data &amp; Platform at PHAIR-EARTH"/></a>
+  <br/><sub>The PHAIR mark, animated: <a href="https://claude.ai/artifact/R3CNCrN5p35opvu8Rq9rpf">see it live</a></sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/Miauneiro">
-    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=2800&pause=900&color=A9CC4A&center=true&vCenter=true&width=820&lines=Senior+Data+Engineer+%26+Lead+Developer+%40+PHAIR-EARTH;Four+climate+apps%2C+one+data+platform;From+raw+observations+to+early+warnings;Physics+first%2C+then+the+model" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=2800&pause=900&color=A9CC4A&center=true&vCenter=true&width=820&lines=Founding+Engineer%2C+Data+%26+Platform+%40+PHAIR-EARTH;Four+climate+apps%2C+one+data+platform;From+raw+observations+to+early+warnings;Physics+first%2C+then+the+model" alt="Typing intro"/>
   </a>
 </p>
 
@@ -26,7 +27,7 @@
 
 ## Now: the PHAIR-EARTH platform
 
-I am **Senior Data Engineer and Lead Developer** at **[PHAIR-EARTH](https://phair-earth.com)** (Physics and AI for a
+I am **Founding Engineer, Data & Platform** at **[PHAIR-EARTH](https://phair-earth.com)** (Physics and AI for a
 Resilient Earth), a climate-risk spin-off of the University of Lisbon (Instituto Dom Luiz). The work grew from one
 station pipeline into a **hub-and-spoke platform**: one data hub with several products on top of it. I designed, built and run
 the hub and the Warning, Downscaling and Calls apps, and I co-develop Risk with our COO, who built it; Layers is built
