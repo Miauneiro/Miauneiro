@@ -1,6 +1,6 @@
 <!-- header -->
 <p align="center">
-  <a href="https://claude.ai/artifact/R3CNCrN5p35opvu8Rq9rpf"><img src="assets/header.svg" width="100%" alt="João Manero - Founding Engineer, Data &amp; Platform at PHAIR-EARTH"/></a>
+  <a href="https://claude.ai/artifact/R3CNCrN5p35opvu8Rq9rpf"><img src="assets/header.webp" width="100%" alt="João Manero - Founding Engineer, Data &amp; Platform at PHAIR-EARTH"/></a>
   <br/><sub>The PHAIR mark, animated: <a href="https://claude.ai/artifact/R3CNCrN5p35opvu8Rq9rpf">see it live</a></sub>
 </p>
 
